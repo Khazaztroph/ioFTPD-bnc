@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ioFTPD-bnc</title>
+  <link rel="stylesheet" href="app.css">
+  <link rel="stylesheet" href="ftps.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><span class="mark">io</span><span>FTPD-bnc</span></div>
+    <div id="health" class="health"><i></i><span>Connecting</span></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div><p class="eyebrow">CONTROL PLANE</p><h1>Traffic at a glance.</h1><p class="muted">Live sessions and relay health, without touching the data plane.</p></div>
+      <div class="route"><span id="listen">—</span><b>→</b><span id="upstream">—</span><em id="ftps">FTPS —</em></div>
+    </section>
+
+    <section class="cards">
+      <article><p>Active sessions</p><strong id="active">0</strong><small id="total">0 since start</small></article>
+      <article><p>Downloaded</p><strong id="down">0 B</strong><small>server → clients</small></article>
+      <article><p>Uploaded</p><strong id="up">0 B</strong><small>clients → server</small></article>
+      <article><p>Uptime</p><strong id="uptime">0s</strong><small id="passive">PASV —</small></article>
+    </section>
+
+    <section class="panel">
+      <div class="panel-title"><div><p class="eyebrow">LIVE</p><h2>Sessions</h2></div><span id="updated">Waiting for data</span></div>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Client</th><th>State</th><th>Connected</th><th class="number">Up</th><th class="number">Down</th></tr></thead>
+        <tbody id="sessions"><tr class="empty"><td colspan="5">No active sessions</td></tr></tbody>
+      </table></div>
+    </section>
+  </main>
+
+  <footer>ioFTPD-bnc · local administration</footer>
+  <script src="app.js"></script>
+  <script src="ftps-status.js"></script>
+</body>
+</html>

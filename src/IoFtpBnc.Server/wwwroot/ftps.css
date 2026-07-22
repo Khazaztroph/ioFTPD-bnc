@@ -1,0 +1,6 @@
+.route em {
+  border-left: 1px solid var(--line);
+  color: var(--green);
+  font-style: normal;
+  padding-left: 12px;
+}
